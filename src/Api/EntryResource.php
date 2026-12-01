@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Shelf\Api;
+namespace ErnestDefoe\Shelf\Api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Shelf\DiscussionLinks;
-use Ernestdefoe\Shelf\Entry;
+use ErnestDefoe\Shelf\DiscussionLinks;
+use ErnestDefoe\Shelf\Entry;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;

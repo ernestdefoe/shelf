@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Shelf\Access;
+namespace ErnestDefoe\Shelf\Access;
 
-use Ernestdefoe\Shelf\Entry;
-use Ernestdefoe\Shelf\ShelfList;
+use ErnestDefoe\Shelf\Entry;
+use ErnestDefoe\Shelf\ShelfList;
 use Flarum\User\Access\AbstractPolicy;
 use Flarum\User\User;
 

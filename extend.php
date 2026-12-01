@@ -1,12 +1,12 @@
 <?php
 
-use Ernestdefoe\Marquee\Api\MediaResource;
-use Ernestdefoe\Shelf\Access\OwnerPolicy;
-use Ernestdefoe\Shelf\Api;
-use Ernestdefoe\Shelf\Entry;
-use Ernestdefoe\Shelf\Search;
-use Ernestdefoe\Shelf\ShelfList;
-use Ernestdefoe\Shelf\TopRated;
+use ErnestDefoe\Marquee\Api\MediaResource;
+use ErnestDefoe\Shelf\Access\OwnerPolicy;
+use ErnestDefoe\Shelf\Api;
+use ErnestDefoe\Shelf\Entry;
+use ErnestDefoe\Shelf\Search;
+use ErnestDefoe\Shelf\ShelfList;
+use ErnestDefoe\Shelf\TopRated;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Api\Schema;

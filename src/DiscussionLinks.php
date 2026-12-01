@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Shelf;
+namespace ErnestDefoe\Shelf;
 
 use Flarum\Api\Context;
 use Flarum\Discussion\Discussion;

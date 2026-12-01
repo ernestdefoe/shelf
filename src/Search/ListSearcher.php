@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Shelf\Search;
+namespace ErnestDefoe\Shelf\Search;
 
-use Ernestdefoe\Shelf\ShelfList;
+use ErnestDefoe\Shelf\ShelfList;
 use Flarum\Search\Database\AbstractSearcher;
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;

@@ -15,6 +15,9 @@
         "flarum/core": "^2.0",
         "ernestdefoe/marquee": "^1.6"
     },
+    "conflict": {
+        "ernestdefoe/marquee": "<1.26.4"
+    },
     "extra": {
         "flarum-extension": {
             "title": "Shelf",
@@ -30,12 +33,13 @@
     "prefer-stable": true,
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Shelf\\": "src/"
-        }
+            "ErnestDefoe\\Shelf\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Shelf\\Tests\\": "tests/"
+            "ErnestDefoe\\Shelf\\Tests\\": "tests/"
         }
     },
     "require-dev": {

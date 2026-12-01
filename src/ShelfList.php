@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Shelf;
+namespace ErnestDefoe\Shelf;
 
 use Carbon\Carbon;
-use Ernestdefoe\Marquee\Media;
+use ErnestDefoe\Marquee\Media;
 use Flarum\Database\AbstractModel;
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Collection;

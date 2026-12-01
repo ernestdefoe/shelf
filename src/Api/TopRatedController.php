@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Shelf\Api;
+namespace ErnestDefoe\Shelf\Api;
 
-use Ernestdefoe\Shelf\DiscussionLinks;
-use Ernestdefoe\Shelf\TopRated;
+use ErnestDefoe\Shelf\DiscussionLinks;
+use ErnestDefoe\Shelf\TopRated;
 use Flarum\Http\RequestUtil;
 use Illuminate\Support\Arr;
 use Laminas\Diactoros\Response\JsonResponse;

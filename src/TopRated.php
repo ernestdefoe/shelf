@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Shelf;
+namespace ErnestDefoe\Shelf;
 
 use Carbon\Carbon;
 use Flarum\Settings\SettingsRepositoryInterface;

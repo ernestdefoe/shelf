@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Shelf\Search\Filter;
+namespace ErnestDefoe\Shelf\Search\Filter;
 
-use Ernestdefoe\Shelf\Entry;
+use ErnestDefoe\Shelf\Entry;
 use Flarum\Foundation\ValidationException;
 use Flarum\Locale\TranslatorInterface;
 use Flarum\Search\Database\DatabaseSearchState;

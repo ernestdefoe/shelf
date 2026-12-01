@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Shelf\Api;
+namespace ErnestDefoe\Shelf\Api;
 
-use Ernestdefoe\Marquee\Media;
-use Ernestdefoe\Shelf\DiscussionLinks;
-use Ernestdefoe\Shelf\Entry;
+use ErnestDefoe\Marquee\Media;
+use ErnestDefoe\Shelf\DiscussionLinks;
+use ErnestDefoe\Shelf\Entry;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\DiscussionResource;
 use Flarum\Api\Schema;
