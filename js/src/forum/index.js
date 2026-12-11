@@ -4,20 +4,11 @@ import LinkButton from 'flarum/common/components/LinkButton';
 import UserPage from 'flarum/forum/components/UserPage';
 import IndexSidebar from 'flarum/forum/components/IndexSidebar';
 import MediaHero from 'ext:ernestdefoe/marquee/forum/components/MediaHero';
-import { Entry, ShelfList } from './models';
 import ShelfControl from './components/ShelfControl';
 import registerWidgets from './widgets';
 import { t } from './util';
 
 app.initializers.add('ernestdefoe-shelf', () => {
-  app.store.models['shelf-entries'] = Entry;
-  app.store.models['shelf-lists'] = ShelfList;
-
-  // Pages load on first visit, not with every forum page.
-  app.routes['shelf.top'] = { path: '/shelf', component: () => import('./components/TopRatedPage') };
-  app.routes['shelf.list'] = { path: '/shelf/lists/:id', component: () => import('./components/ListPage') };
-  app.routes['user.shelf'] = { path: '/u/:username/shelf', component: () => import('./components/ShelfPage') };
-
   // Every Marquee card: the members' stars, yours, and the shelf menu.
   extend(MediaHero.prototype, 'actionItems', function (items) {
     const media = this.attrs.link.media;
@@ -48,3 +39,5 @@ app.initializers.add('ernestdefoe-shelf', () => {
 
   registerWidgets();
 });
+
+export { default as extend } from './extend';
