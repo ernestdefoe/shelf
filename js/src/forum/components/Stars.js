@@ -8,6 +8,13 @@ import { ratingAt, starsLabel } from '../rating';
  * readers get a real slider. `value` is 1-10 (or null), `onchange` gets 1-10,
  * or null when the rating is cleared with 0.
  */
+/** The half star under the pointer. Right to left, the stars fill from the right. */
+function pointed(e) {
+  const input = e.currentTarget;
+  const x = getComputedStyle(input).direction === 'rtl' ? input.clientWidth - e.offsetX : e.offsetX;
+  return ratingAt(x, input.clientWidth);
+}
+
 export default class Stars extends Component {
   oninit(vnode) {
     super.oninit(vnode);
@@ -37,11 +44,11 @@ export default class Stars extends Component {
             value={value || 0}
             aria-label={label}
             aria-valuetext={value ? starsLabel(value) : '0'}
-            onpointermove={(e) => (this.hover = ratingAt(e.offsetX, e.currentTarget.clientWidth))}
+            onpointermove={(e) => (this.hover = pointed(e))}
             onpointerleave={() => (this.hover = null)}
             onclick={(e) => {
               // A click is a deliberate pick: the half star under the pointer.
-              const picked = e.detail ? ratingAt(e.offsetX, e.currentTarget.clientWidth) : Number(e.currentTarget.value);
+              const picked = e.detail ? pointed(e) : Number(e.currentTarget.value);
               e.currentTarget.value = picked;
               onchange(picked === value ? null : picked);
             }}
